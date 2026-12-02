@@ -53,7 +53,7 @@ body {
 }
 
 .hero {
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
 }
 
 .hero h1 {
@@ -66,6 +66,37 @@ body {
 .hero p {
   color: #6b7280;
   font-size: 1.05rem;
+}
+
+.search-wrap {
+  margin-bottom: 1.75rem;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 460px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #111827;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.search-input:focus {
+  border-color: #111827;
+  box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.08);
+}
+
+.empty {
+  padding: 2rem;
+  background-color: #ffffff;
+  border: 1px dashed #d1d5db;
+  border-radius: 12px;
+  color: #4b5563;
+  text-align: center;
 }
 
 .grid {
@@ -82,6 +113,8 @@ body {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+  text-decoration: none;
+  color: inherit;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
@@ -118,4 +151,71 @@ body {
   background-color: #f3f4f6;
   padding: 0.2rem 0.55rem;
   border-radius: 999px;
+}
+
+.recipe-detail {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: #4b5563;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.back-link:hover {
+  color: #111827;
+}
+
+.detail-hero {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.detail-emoji {
+  font-size: 3.5rem;
+  line-height: 1;
+}
+
+.detail-hero h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #111827;
+}
+
+.detail-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.detail-section {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.detail-section h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+.detail-list {
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  color: #374151;
 }
